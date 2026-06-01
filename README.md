@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Debanjan Kola
 
-<!--
-**DebanjanKola/DebanjanKola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc CS Student
 
-Here are some ideas to get you started:
+## Research Interests
+- Quantum Computing
+- Quantum Machine Learning
+- Lackadaisical Quantum Walk
+- Quantum Algorithms
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Work
+- Quantum Walk Implementation
+- Graph Neural Networks for Approximating Vertex Cover and Matching Problems
+- Hybrid QCNN for Water Body Classification
+
+
+## Publications & Achievements
+- Science Academies Certificate
+- Research Projects
+
+## Skills
+Python | Qiskit | CUDA-Q | MATLAB | LaTeX | Linux | C
